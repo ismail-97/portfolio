@@ -1,0 +1,42 @@
+{
+  "about": "hakkımda",
+  "projects": "projeler",
+  "challenges": "çalışmalar",
+  "contact": "İletişim",
+  "welcome": "merhaba",
+  "I'm": "ben", 
+  "junior web developer": "Junior Web Geliştirici",
+  "view Projects": "Projeleri Gör",
+  "about paragraph": "Ankara Üniversitesi Bilgisayar Mühendisliği mezunuyum ve full-stack web geliştirme alanına büyük bir ilgi duyuyorum. Helsinki Üniversitesi tarafından sunulan Full Stack Web Development kursunu tamamladım. Bu kurs sayesinde React ve Node.js kullanarak modern web uygulamaları geliştirmeyi öğrendim. Edindiğim bilgileri React, Node.js ve TypeScript kullanarak çeşitli projeler geliştirerek ve real-world kodlama problemlerini çözerek uyguladım. Verimli ve ölçeklenebilir web çözümleri oluşturma konusundaki yeteneklerimi sürekli olarak geliştirmeye devam ediyorum.",
+  "education": "eğitim",
+  "sep": "eylül",
+  "jul": "temmuz",
+  "education details": "Bilgisayar Mühendisliği Lisans — Ankara Üniversitesi",
+  "education date": "Eylül 2018 - Temmuz 2022",
+  "grade": "ortalama",
+  "live": "canlı",
+  "challange description": "Mini projeler içermektedir: vaka çalışmaları, ödevler ve kodlama çalışmaları.",
+  "skills": "teknolojiler",
+  "footer": "React, TypeScript ve Bootstrap ile geliştirildi",
+  "projectData": {
+    "arved": {
+      "title": "Akademik Makale Yönetim Sistemi",
+      "description": "ARVED, akademik makaleleri yönetmek ve raporlar oluşturmak için geliştirilmiş bir fullstack projedir. React, Node.js ve MongoDB ile geliştirilmiş olup, Bootstrap ile stillendirilmiştir."
+    }
+  },
+    "challangeData": {
+    "redesign": {
+      "title": "Web Sayfası Yeniden Tasarımı",
+      "description": "Bu görevde, belirli bir web sayfası, mevcut işlevselliği korunarak ve tasarım ilkelerine uygun şekilde, tamamen farklı bir arayüzle yeniden oluşturulmuştur."
+    },
+    "productListing": {
+      "title": "Ürün Listeleme Sayfası",
+      "description": "Bu görevde, JSON kaynağından veri alarak ve canlı altın fiyatı bilgisiyle zenginleştirerek RESTful API ve kullanıcı arayüzü geliştirilmiştir."
+    },
+    "courseEnrollment": {
+      "title": "Ders Kayıt API",
+      "description": "JWT kimlik doğrulaması kullanan, kullanıcı rolüne göre yetkilendirme yapan ve veritabanına veri kaydeden bir ders ve kayıt yönetimi için RESTful API geliştirilmiştir."
+    }
+  }
+
+}

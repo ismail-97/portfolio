@@ -1,0 +1,83 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.main-frame{
+  /* position: relative; */
+  /* background-color: white; */
+  /* color: black; */
+  /* height: 90vh; */
+  /* box-shadow: 0 4px 24px rgba(0, 0, 0, 0.05); */
+  font-family: 'inter', sans-serif;
+}
+
+.profile-photo{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.link {
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.skill{
+  background-color: #FAFAFA;
+}
+
+.icon{
+  width: 24px;
+  border: 2px solid #ffffff;
+}
+
+.navbar{
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.nav-link {
+  color: white;
+}
+
+.footer{
+  color: white;
+
+  position: sticky;
+  left: 0;
+  bottom: 0;
+  font-size: 0.9rem;
+  padding: 0.2rem;
+  z-index: 1;
+
+}
+
+.swiper-button-prev, .swiper-button-next {
+  color: #111!important;
+}
+
+[data-bs-theme="dark"] .swiper-button-next,
+[data-bs-theme="dark"] .swiper-button-prev {
+  color: #FAFAFA!important;; /* For dark mode */
+}
+
+@media (max-width: 520px) {
+  .swiper-button-prev, .swiper-button-next {
+    --swiper-navigation-size: 30px!important;
+  }
+}
+
+.challange-img {
+  height: 300px;
+  object-fit:contain;
+}
+

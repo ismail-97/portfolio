@@ -1,0 +1,22 @@
+[
+    {
+        "title": "challangeData.redesign.title",
+        "description": "challangeData.redesign.description",
+        "img": "redesign.png",
+        "github": "https://github.com/ismail-97/webpage-redesign-challenge",
+        "demo": "https://webpage-redesign-challenge.onrender.com/" 
+    },
+    {
+        "title": "challangeData.productListing.title",
+        "description": "challangeData.productListing.description",
+        "img": "productListing.png",
+        "github": "https://github.com/ismail-97/product-listing-fullstack-task",
+        "demo": "https://product-listing-interface.onrender.com/" 
+    },
+    {
+        "title": "challangeData.courseEnrollment.title",
+        "description": "challangeData.courseEnrollment.description",
+        "img": "restapi.png",
+        "github": "https://github.com/ismail-97/course-enrollment-web-service"
+    }
+]
