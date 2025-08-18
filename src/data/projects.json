@@ -3,7 +3,7 @@
         "title": "projectData.arved.title",
         "description": "projectData.arved.description",
         "tech": ["React", "Node.js", "MongoDB"],
-        "github": "https://github.com/ismail-97/ARVED-server",
+        "github": "https://github.com/ismail-97/arved",
         "demo": "https://arved-system.onrender.com/"
     }
 ]
