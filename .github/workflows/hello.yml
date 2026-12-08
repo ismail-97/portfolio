@@ -12,3 +12,11 @@ jobs:
       - name: Say hello
         run: |
           echo "Hello World!"
+
+      - name: Run data
+        run: |
+          date
+
+      - name: Run ls -l
+        run: |
+          ls -l
